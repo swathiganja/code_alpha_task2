@@ -1,0 +1,188 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+.bg-animation{
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at top left,#2563eb33,transparent 40%),
+radial-gradient(circle at bottom right,#06b6d433,transparent 40%);
+z-index:-1;
+}
+
+header{
+padding:20px 8%;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+min-height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:50px 8%;
+gap:80px;
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero h1{
+font-size:4rem;
+margin:10px 0;
+}
+
+.hero span{
+color:#38bdf8;
+font-weight:600;
+}
+
+.hero p{
+margin:20px 0;
+line-height:1.7;
+}
+
+.hero-image img{
+width:380px;
+height:380px;
+object-fit:cover;
+border-radius:50%;
+border:5px solid #38bdf8;
+box-shadow:0 0 40px #38bdf8;
+}
+
+.buttons{
+display:flex;
+gap:20px;
+}
+
+.btn,
+.btn-outline{
+padding:12px 25px;
+border-radius:10px;
+text-decoration:none;
+font-weight:600;
+}
+
+.btn{
+background:#2563eb;
+color:white;
+}
+
+.btn-outline{
+border:2px solid #2563eb;
+color:white;
+}
+
+section{
+padding:100px 10%;
+}
+
+section h2{
+font-size:2.3rem;
+margin-bottom:40px;
+text-align:center;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+padding:25px;
+border-radius:20px;
+}
+
+.skills-grid,
+.project-grid,
+.timeline{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:20px;
+transition:.3s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+.featured{
+border:2px solid #38bdf8;
+}
+
+.tags{
+margin:15px 0;
+}
+
+.tags span{
+padding:5px 10px;
+background:#2563eb;
+border-radius:10px;
+margin-right:10px;
+font-size:12px;
+}
+
+.contact-card{
+text-align:center;
+}
+
+footer{
+padding:30px;
+text-align:center;
+border-top:1px solid #ffffff22;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero-image img{
+width:280px;
+height:280px;
+}
+
+.buttons{
+justify-content:center;
+}
+
+}
